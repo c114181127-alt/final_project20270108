@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>海洋探索 Ocean World</title>
+
+    <style>
+        /* ===== CH10 背景與漸層 ===== */
+        body {
+            margin: 0;
+            font-family: "Microsoft JhengHei", sans-serif;
+            background: linear-gradient(to bottom, #dff6ff, #ffffff);
+            color: #123b55;
+        }
+
+        header {
+            background: linear-gradient(to right, #006994, #00b4d8);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        /* ===== CH11 Flex 彈性版面 ===== */
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #023e5a;
+            padding: 15px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #00b4d8;
+            border-radius: 10px;
+        }
+
+        /* ===== CH11 Grid 格線版面 ===== */
+        .container {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .title {
+            text-align: center;
+            color: #0077a8;
+            margin-bottom: 25px;
+        }
+
+        .intro {
+            background-color: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px #b5dce8;
+            overflow: auto;
+        }
+
+        /* CH11 float */
+        .intro-box {
+            float: left;
+            width: 120px;
+            height: 120px;
+            margin: 0 20px 10px 0;
+            background: linear-gradient(135deg, #00b4d8, #0077a8);
+            border-radius: 50%;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 45px;
+        }
+
+        /* CH11 Grid */
+        .animal-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .animal {
+            background-color: white;
+            text-align: center;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px #b5dce8;
+
+            /* CH12 轉場效果 */
+            transition: transform 0.4s;
+        }
+
+        /* CH12 變形處理 */
+        .animal:hover {
+            transform: scale(1.08) rotate(2deg);
+        }
+
+        .animal .emoji {
+            font-size: 65px;
+        }
+
+        .animal h3 {
+            color: #0077a8;
+        }
+
+        /* ===== CH10 表格屬性 ===== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #008cba;
+            padding: 15px;
+            text-align: center;
+        }
+
+        th {
+            background: linear-gradient(to right, #0077a8, #00b4d8);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #e1f5fe;
+        }
+
+        /* ===== CH12 轉場按鈕 ===== */
+        .btn {
+            display: inline-block;
+            background-color: #0077a8;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: 0.4s;
+        }
+
+        .btn:hover {
+            background-color: #00b4d8;
+            transform: scale(1.1);
+        }
+
+        footer {
+            background-color: #023e5a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        /* ===== CH12 媒體查詢 RWD ===== */
+        @media screen and (max-width: 768px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            .animal-list {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .intro-box {
+                float: none;
+                margin: 0 auto 20px;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            table {
+                font-size: 14px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- 網頁標題 -->
+    <header id="top">
+        <h1>🌊 海洋探索 Ocean World</h1>
+        <p>探索海洋的奧秘，認識美麗的海洋生物</p>
+    </header>
+
+    <!-- 導覽列 -->
+    <nav>
+        <a href="#top">首頁</a>
+        <a href="#about">海洋介紹</a>
+        <a href="#animals">海洋生物</a>
+        <a href="#knowledge">海洋知識</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- 海洋介紹 -->
+        <section id="about">
+            <h2 class="title">🌍 認識海洋</h2>
+
+            <div class="intro">
+                <div class="intro-box">🌊</div>
+
+                <h3>海洋是地球的重要資源</h3>
+
+                <p>
+                    海洋覆蓋地球表面的大部分區域，
+                    是許多生物的家園，也提供人類重要的資源。
+                    海洋不僅能調節氣候，還具有豐富的生態系統。
+                </p>
+
+                <p>
+                    我們應該重視海洋環境保護，
+                    減少塑膠垃圾，維護海洋生物的生存環境。
+                </p>
+            </div>
+        </section>
+
+        <!-- 海洋生物 -->
+        <section id="animals">
+            <h2 class="title">🐬 海洋生物介紹</h2>
+
+            <div class="animal-list">
+
+                <div class="animal">
+                    <div class="emoji">🐬</div>
+                    <h3>海豚</h3>
+                    <p>
+                        海豚是非常聰明的海洋哺乳動物，
+                        會使用聲音進行溝通。
+                    </p>
+                </div>
+
+                <div class="animal">
+                    <div class="emoji">🐢</div>
+                    <h3>海龜</h3>
+                    <p>
+                        海龜生活在海洋中，
+                        以海草、水母等作為食物。
+                    </p>
+                </div>
+
+                <div class="animal">
+                    <div class="emoji">🐠</div>
+                    <h3>熱帶魚</h3>
+                    <p>
+                        熱帶魚擁有鮮豔的外表，
+                        常生活在珊瑚礁附近。
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 海洋知識表格 -->
+        <section id="knowledge">
+            <h2 class="title">📚 海洋生物知識</h2>
+
+            <table>
+                <tr>
+                    <th>生物名稱</th>
+                    <th>生物類型</th>
+                    <th>生活環境</th>
+                </tr>
+
+                <tr>
+                    <td>海豚</td>
+                    <td>哺乳類</td>
+                    <td>海洋</td>
+                </tr>
+
+                <tr>
+                    <td>海龜</td>
+                    <td>爬蟲類</td>
+                    <td>海洋</td>
+                </tr>
+
+                <tr>
+                    <td>熱帶魚</td>
+                    <td>魚類</td>
+                    <td>珊瑚礁</td>
+                </tr>
+
+            </table>
+        </section>
+
+        <!-- 按鈕 -->
+        <section style="text-align:center; margin-top:40px;">
+            <h2>一起保護海洋！</h2>
+            <p>從日常生活開始，減少垃圾與塑膠使用。</p>
+            <a href="#top" class="btn">回到首頁 ↑</a>
+        </section>
+
+    </div>
+
+    <!-- 頁尾 -->
+    <footer>
+        <p>Ocean World 海洋探索</p>
+        <p>海洋保育從你我做起 © 2026</p>
+    </footer>
+
+</body>
+</html>
