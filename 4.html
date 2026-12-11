@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>互動卡片</title>
+
+    <style>
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .card {
+            width: 200px;
+            padding: 30px;
+            background-color: lightblue;
+            text-align: center;
+            border-radius: 10px;
+
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="text-align:center;">互動卡片展示</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>卡片一</h2>
+            <p>HTML</p>
+        </div>
+
+        <div class="card">
+            <h2>卡片二</h2>
+            <p>CSS</p>
+        </div>
+
+        <div class="card">
+            <h2>卡片三</h2>
+            <p>JavaScript</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

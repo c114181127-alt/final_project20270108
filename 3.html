@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>三欄作品展示</title>
+
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .card {
+            background-color: lightblue;
+            padding: 30px;
+            text-align: center;
+            border: 1px solid blue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 style="text-align:center;">作品展示</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>作品一</h2>
+            <p>網頁設計</p>
+        </div>
+
+        <div class="card">
+            <h2>作品二</h2>
+            <p>平面設計</p>
+        </div>
+
+        <div class="card">
+            <h2>作品三</h2>
+            <p>程式設計</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
